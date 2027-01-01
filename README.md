@@ -25,6 +25,13 @@ I'm passionate about building software solutions, exploring artificial intellige
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=haroono2&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=haroono2&layout=compact&theme=tokyonight)
+
+
 ### 💡 Current Projects
 - AI FarmConnect — Rebuilding
 - School Management System — Rebuilding
